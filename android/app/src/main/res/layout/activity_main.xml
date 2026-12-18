@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Carpeta de Salud Madrid"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acceso con certificado digital (FNMT/Camerfirma), DNIe, Cl@ve PIN o Cl@ve Permanente."
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Método de acceso" />
+
+        <Spinner
+            android:id="@+id/methodSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Filtro certificado (opcional, ej. FNMT)" />
+
+        <EditText
+            android:id="@+id/subjectInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="FNMT / Camerfirma / NIF"
+            android:inputType="text"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/dryRunCheck"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Modo simulación (dry-run)"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/accessButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acceder a Carpeta de Salud" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:text="Seleccione un método y pulse Acceder."
+            android:textIsSelectable="true" />
+
+    </LinearLayout>
+</ScrollView>

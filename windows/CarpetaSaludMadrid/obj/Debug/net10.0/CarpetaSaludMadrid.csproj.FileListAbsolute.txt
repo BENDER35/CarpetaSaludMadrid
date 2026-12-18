@@ -1,0 +1,14 @@
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/bin/Debug/net10.0/CarpetaSaludMadrid
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/bin/Debug/net10.0/CarpetaSaludMadrid.deps.json
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/bin/Debug/net10.0/CarpetaSaludMadrid.runtimeconfig.json
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/bin/Debug/net10.0/CarpetaSaludMadrid.dll
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/bin/Debug/net10.0/CarpetaSaludMadrid.pdb
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/obj/Debug/net10.0/CarpetaSaludMadrid.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/obj/Debug/net10.0/CarpetaSaludMadrid.AssemblyInfoInputs.cache
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/obj/Debug/net10.0/CarpetaSaludMadrid.AssemblyInfo.cs
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/obj/Debug/net10.0/CarpetaSaludMadrid.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/obj/Debug/net10.0/CarpetaSaludMadrid.dll
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/obj/Debug/net10.0/refint/CarpetaSaludMadrid.dll
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/obj/Debug/net10.0/CarpetaSaludMadrid.pdb
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/obj/Debug/net10.0/CarpetaSaludMadrid.genruntimeconfig.cache
+/home/bender/Descargas/sc_carpsal/windows/CarpetaSaludMadrid/obj/Debug/net10.0/ref/CarpetaSaludMadrid.dll

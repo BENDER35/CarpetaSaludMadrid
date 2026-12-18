@@ -1,0 +1,12 @@
+{
+  "authMethod": "certificate",
+  "targetUrl": "https://carpetasalud.comunidad.madrid",
+  "certificateThumbprint": "",
+  "certificateSubjectContains": "FNMT",
+  "pfxPath": "",
+  "pfxPassword": "",
+  "openBrowser": true,
+  "listCertificates": false,
+  "timeoutSeconds": 30,
+  "extraHeaders": {}
+}
